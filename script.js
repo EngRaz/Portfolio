@@ -54,7 +54,7 @@ ScrollReveal().reveal('.home-content p, about-container', { origin: 'right' });
 
 /*==================== typed jss ====================*/
 const typed = new Typed('.multiple-text', {
-    strings: ['Electrical Installation', 'CCTV Installation', 'Solar Installation','Plumbing Services','Invereter Repairs','Intercoms','24hrs Customer Care'],
+    strings: ['Electrical Installation', 'CCTV Installation', 'Solar Installation','Plumbing Services','Inverter Repairs','Intercoms','24hrs Customer Care'],
     typeSpeed: 100,
     backSpeed: 100,
     backDelay: 1000,
